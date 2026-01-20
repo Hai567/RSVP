@@ -35,7 +35,7 @@ export default function RSVPDisplay({
 
     return (
         <div
-            className="relative flex items-center justify-center w-full select-none overflow-hidden rounded-xl"
+            className="relative flex flex-1 items-center justify-center w-full select-none overflow-hidden rounded-xl"
             style={{ minHeight: rsvpMinHeight }}
         >
             {/* Subtle background glow effect */}

@@ -43,8 +43,8 @@ export function useRSVPReader() {
     const startReading = useCallback((wpm: number, timerMinutes: number | null = null) => {
         if (state.words.length === 0) return;
 
-        // If at the end, reset to beginning
-        if (state.currentIndex >= state.words.length) {
+        // If at the end (or on the last word), reset to beginning
+        if (state.currentIndex >= state.words.length - 1) {
             setState(prev => ({ ...prev, currentIndex: 0 }));
         }
 

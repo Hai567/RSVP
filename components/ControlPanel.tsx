@@ -130,15 +130,19 @@ export default function ControlPanel({
             {/* Keyboard Shortcuts Hint */}
             <div className="text-center text-xs text-slate-500 dark:text-slate-400 space-x-3">
                 <span className="inline-flex items-center gap-1.5">
-                    <kbd className="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded font-mono text-[10px]">Space</kbd>
+                    <kbd className="px-2 py-1 bg-slate-100 dark:bg-slate-700 dark:border dark:border-slate-600 rounded font-mono text-[10px]">Space</kbd>
                     <span>Play/Pause</span>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                    <kbd className="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded font-mono text-[10px]">←/→</kbd>
+                    <kbd className="px-2 py-1 bg-slate-100 dark:bg-slate-700 dark:border dark:border-slate-600 rounded font-mono text-[10px]">←/→</kbd>
                     <span>Navigate</span>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                    <kbd className="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded font-mono text-[10px]">R</kbd>
+                    <kbd className="px-2 py-1 bg-slate-100 dark:bg-slate-700 dark:border dark:border-slate-600 rounded font-mono text-[10px]">shift + ←/→</kbd>
+                    <span>+- 10 Navigate</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                    <kbd className="px-2 py-1 bg-slate-100 dark:bg-slate-700 dark:border dark:border-slate-600 rounded font-mono text-[10px]">R</kbd>
                     <span>Reset</span>
                 </span>
             </div>

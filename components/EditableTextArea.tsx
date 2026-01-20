@@ -102,7 +102,7 @@ export default function EditableTextArea({
 
     return (
         <>
-            <div className="card p-4 space-y-4 h-full flex flex-col">
+            <div className="card p-4 space-y-4 flex flex-col h-full">
                 {/* Header with actions */}
                 <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-700 pb-3">
                     <div className="flex items-center gap-2">
@@ -144,7 +144,7 @@ export default function EditableTextArea({
                                 }
                             }}
                             disabled={isPlaying}
-                            className="text-xs px-2 py-1 bg-slate-100 dark:bg-slate-800 border-none rounded text-slate-600 dark:text-slate-400 cursor-pointer hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors focus:ring-1 focus:ring-blue-500"
+                            className="text-xs px-3 py-1.5 bg-gradient-to-br from-blue-50 to-slate-50 dark:from-slate-800 dark:to-slate-800/80 border border-slate-300 dark:border-slate-600 rounded-lg text-slate-700 dark:text-slate-300 font-semibold cursor-pointer hover:from-blue-100 hover:to-slate-100 dark:hover:from-slate-700 dark:hover:to-slate-700/80 hover:border-blue-300 dark:hover:border-slate-500 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 disabled:opacity-50 disabled:cursor-not-allowed shadow-sm hover:shadow-md custom-scrollbar"
                             defaultValue=""
                         >
                             <option value="" disabled>Load Sample</option>
@@ -165,8 +165,7 @@ export default function EditableTextArea({
 
                 {/* Main Content Area */}
                 <div
-                    className="flex-1 overflow-y-auto scroll-smooth relative custom-scrollbar"
-                    style={{ minHeight: textInputMinHeight }}
+                    className="flex-1 h-full overflow-y-auto scroll-smooth relative custom-scrollbar"
                 >
                     {mode === 'view' && words.length > 0 ? (
                         // Reading mode: Highlighted words
@@ -177,7 +176,7 @@ export default function EditableTextArea({
                                     className={`
                                         inline-block px-1 py-0.5 rounded transition-all duration-150 cursor-pointer select-none
                                         ${index === currentIndex
-                                            ? 'bg-blue-500/20 border-b-2 border-blue-500 font-semibold text-slate-900 dark:text-slate-50'
+                                            ? 'bg-blue-500/20 font-semibold text-slate-900 dark:text-slate-50'
                                             : 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400'
                                         }
                                     `}

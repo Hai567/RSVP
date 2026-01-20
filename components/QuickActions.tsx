@@ -73,8 +73,8 @@ export default function QuickActions({
                             key={preset.value}
                             onClick={() => onWPMChange(preset.value)}
                             className={`flex-1 py-1.5 text-[10px] font-medium rounded-md transition-colors ${wpm === preset.value
-                                    ? 'bg-blue-100 text-blue-700 dark:bg-blue-900/50 dark:text-blue-300 ring-1 ring-blue-500/20'
-                                    : 'bg-slate-50 text-slate-500 hover:bg-slate-100 dark:bg-slate-800/50 dark:text-slate-400 dark:hover:bg-slate-800'
+                                ? 'bg-blue-100 text-blue-700 dark:bg-blue-900/50 dark:text-blue-300 ring-1 ring-blue-500/20'
+                                : 'bg-slate-50 text-slate-500 hover:bg-slate-100 dark:bg-slate-800/50 dark:text-slate-400 dark:hover:bg-slate-800'
                                 }`}
                         >
                             {preset.value}
@@ -108,8 +108,8 @@ export default function QuickActions({
                             key={min}
                             onClick={() => onTimerChange(min)}
                             className={`py-2 text-xs font-medium rounded-lg transition-all ${timerMinutes === min
-                                    ? 'bg-orange-500 text-white shadow-md shadow-orange-500/20'
-                                    : 'bg-slate-50 text-slate-600 hover:bg-slate-100 dark:bg-slate-800/50 dark:text-slate-400 dark:hover:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700'
+                                ? 'bg-orange-500 text-white shadow-md shadow-orange-500/20'
+                                : 'bg-slate-50 text-slate-600 hover:bg-slate-100 dark:bg-slate-800/50 dark:text-slate-400 dark:hover:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700'
                                 }`}
                         >
                             {min}m
